@@ -1,0 +1,68 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(180deg, #ffeef5, #ffe5f0);
+  font-family: "Poppins", sans-serif;
+}
+
+.intro {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.bunny {
+  position: absolute;
+  top: 20%;
+  right: -200px;
+  width: 120px;
+  animation: moveBunny 4s ease-in-out forwards;
+}
+
+@keyframes moveBunny {
+  0% { right: -200px; top: 20%; }
+  50% { right: 40%; top: 10%; }
+  100% { right: 110%; top: 20%; }
+}
+
+.heartIntro {
+  position: absolute;
+  top: 60%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 26px;
+  color: #ff4d79;
+  opacity: 0;
+  transition: opacity 1s ease;
+  cursor: pointer;
+}
+
+.heartIntro.show {
+  opacity: 1;
+}
+
+.hidden {
+  display: none;
+}
+
+#mainContent {
+  text-align: center;
+  animation: fadeIn 1.2s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.gift-img {
+  width: 250px;
+  margin-top: 10px;
+  border-radius: 20px;
+  box-shadow: 0 0 10px #ff94b8;
+}
